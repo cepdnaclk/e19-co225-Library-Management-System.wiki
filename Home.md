@@ -31,3 +31,33 @@ Please note that this wiki is a living resource that welcomes contributions from
           Library staff members have access to detailed member information, including personal details, a list of currently borrowed books with due dates, and a history of borrowings. They can also view comprehensive book details, allowing for efficient management of the library's collection.
 
 **Collaborative and Living Documentation:** The project's GitHub Wiki page serves as a centralized documentation resource. It provides guidelines, instructions, and explanations of system functionalities. The community is encouraged to contribute to the documentation, ensuring that it evolves and improves over time.
+
+
+# Tools Used in the Library Management System Project
+
+The library management system project was developed using a combination of powerful tools and technologies to create an efficient and user-friendly application. The primary tools utilized in this project were Android Studio as the development environment and Firebase as the database platform. Let's explore these tools in detail:
+
+## Android Studio
+Android Studio, the official Integrated Development Environment (IDE) for Android app development, played a crucial role in building the library management system. With its comprehensive set of features and developer-friendly interface, Android Studio provided a robust foundation for the project.
+
+Some key features of Android Studio that benefited the development process include:
+
+**Code Editor:** Android Studio's code editor offers advanced functionalities such as code completion, code navigation, and syntax highlighting, which facilitated efficient coding and increased productivity.
+
+**Layout Editor:** The layout editor in Android Studio enabled developers to design the user interface (UI) of the application visually. It provided drag-and-drop functionality and real-time preview, allowing for rapid UI prototyping and development.
+
+**Emulator:** Android Studio's built-in emulator provided a virtual Android device for testing the application. It allowed developers to run and debug the app on different virtual devices with various configurations, ensuring compatibility and smooth user experience across devices.
+
+**Gradle Build System:** Android Studio utilized the Gradle build system, which streamlined the build process and managed project dependencies. Gradle made it easier to add external libraries and maintain a modular project structure.
+
+
+## Firebase
+Firebase, a comprehensive mobile and web application development platform, was chosen as the database solution for the library management system. Firebase provided a range of services and tools that simplified the development process and enhanced the system's functionality.
+
+The following Firebase services were utilized in the project:
+
+**Firebase Realtime Database:** Firebase Realtime Database served as the primary data storage for the library management system. It provided a cloud-hosted NoSQL database that facilitated real-time data synchronization across multiple clients. This enabled seamless updates and ensured consistent data availability for both library staff and members.
+
+**Firebase Authentication**: Firebase Authentication handled user authentication and authorization in the library management system. It allowed users to sign up, log in, and securely access their personalized accounts, ensuring data privacy and access control.
+
+
