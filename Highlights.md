@@ -12,4 +12,4 @@
 **Comprehensive Member and Book Details:** 
           Library staff members have access to detailed member information, including personal details, a list of currently borrowed books with due dates, and a history of borrowings. They can also view comprehensive book details, allowing for efficient management of the library's collection.
 
-Collaborative and Living Documentation: The project's GitHub Wiki page serves as a centralized documentation resource. It provides guidelines, instructions, and explanations of system functionalities. The community is encouraged to contribute to the documentation, ensuring that it evolves and improves over time.
+**Collaborative and Living Documentation:** The project's GitHub Wiki page serves as a centralized documentation resource. It provides guidelines, instructions, and explanations of system functionalities. The community is encouraged to contribute to the documentation, ensuring that it evolves and improves over time.
