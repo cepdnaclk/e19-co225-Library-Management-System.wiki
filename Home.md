@@ -33,11 +33,11 @@ Please note that this wiki is a living resource that welcomes contributions from
 **Collaborative and Living Documentation:** The project's GitHub Wiki page serves as a centralized documentation resource. It provides guidelines, instructions, and explanations of system functionalities. The community is encouraged to contribute to the documentation, ensuring that it evolves and improves over time.
 
 
-# Tools Used in the Library Management System Project
+## Tools Used in the Library Management System Project
 
 The library management system project was developed using a combination of powerful tools and technologies to create an efficient and user-friendly application. The primary tools utilized in this project were Android Studio as the development environment and Firebase as the database platform. Let's explore these tools in detail:
 
-## Android Studio
+### Android Studio
 Android Studio, the official Integrated Development Environment (IDE) for Android app development, played a crucial role in building the library management system. With its comprehensive set of features and developer-friendly interface, Android Studio provided a robust foundation for the project.
 
 Some key features of Android Studio that benefited the development process include:
@@ -51,7 +51,7 @@ Some key features of Android Studio that benefited the development process inclu
 **Gradle Build System:** Android Studio utilized the Gradle build system, which streamlined the build process and managed project dependencies. Gradle made it easier to add external libraries and maintain a modular project structure.
 
 
-## Firebase
+### Firebase
 Firebase, a comprehensive mobile and web application development platform, was chosen as the database solution for the library management system. Firebase provided a range of services and tools that simplified the development process and enhanced the system's functionality.
 
 The following Firebase services were utilized in the project:
