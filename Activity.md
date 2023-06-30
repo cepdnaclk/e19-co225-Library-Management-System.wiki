@@ -44,6 +44,62 @@ My contributions encompassed creating and managing the book database, designing 
 
 ## Book Search
 
+The book search functionality in our library database management system mobile app allows users to search for books by their names and retrieve detailed information about them. This feature was implemented using Android Studio and Firebase as the backend database.(This part was developed by E/19/133)
+
+### Functionality
+
+- **User Input**: Users enter the name of the book they want to search for in the designated search bar.
+- **Case Insensitivity**: To enhance user experience, we implemented a case-insensitive search mechanism. This means that the app retrieves book information regardless of the case used in the search query.
+- **Data Retrieval**: The app compares the user's input with the book names stored in the Firebase database.
+  - If a match is found, the app retrieves the book's details, including the book name, author, number of copies available, and book ID.
+  - If no match is found, the app displays a "failed to read" message, indicating that the book was not found in the database.
+- **Firebase Integration**: We utilized Firebase as our backend database to store the book information. The book name serves as the key to access the corresponding data, which includes the book's details.
+- **Success Message**: Upon successful retrieval of book information, the app displays a "successfully read" message, providing feedback to the user.
+- **Empty Search**: If the user leaves the search bar empty and tries to search, the app displays a "please enter book name" message, prompting the user to provide a valid book name.
+
+### Troubleshooting Case Sensitivity
+
+Initially, we encountered an issue with case sensitivity during the book search process. Users had to input the exact book name with the correct case to retrieve the information successfully. However, we addressed this concern by implementing case-insensitive searching. Now, users can search for books without being concerned about the case of their input.
+
+This enhancement significantly improves the user experience, making the book search feature more intuitive and user-friendly.
+
+The book search functionality is implemented in the `BOOK_SEARCH` class, which extends the `AppCompatActivity` class.
+
+'''
+The staff search and member search functionalities in our library database management system mobile app allow staff members and administrators to search for staff and member details using their email IDs as unique identifiers. These features provide quick access to important information about staff and members for administrative purposes. Both functionalities are only available for staff and administrators.
+
+== Staff Search ==
+
+The staff search feature enables authorized staff members and administrators to retrieve detailed information about staff members by searching with their email IDs.
+
+=== Functionality ===
+
+- User Input: Staff members or administrators enter the email ID of the staff member they want to search for in the designated search bar.
+- Data Retrieval: The app compares the user's input with the email IDs stored in the backend database.
+- If a match is found, the app retrieves the staff member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
+- If no match is found, the app displays a "failed to read" message, indicating that the staff member was not found in the database.
+- Success Message: Upon successful retrieval of staff member information, the app displays a "successfully read" message, providing feedback to the user.
+- Empty Search: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
+
+== Member Search ==
+
+The member search feature allows authorized staff members and administrators to retrieve detailed information about library members using their email IDs.
+
+=== Functionality ===
+
+- User Input: Staff members or administrators enter the email ID of the member they want to search for in the designated search bar.
+- Data Retrieval: The app compares the user's input with the email IDs stored in the backend database.
+- If a match is found, the app retrieves the member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
+- If no match is found, the app displays a "failed to read" message, indicating that the member was not found in the database.
+- Success Message: Upon successful retrieval of member information, the app displays a "successfully read" message, providing feedback to the user.
+- Empty Search: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
+
+=== Note ===
+
+The staff search and member search functionalities are designed specifically for staff members and administrators to access sensitive information. Regular users do not have access to these features.
+
+These functionalities enhance the administrative capabilities of our library database management system, providing quick and convenient access to staff and member details for authorized personnel.
+
 ## Book List
 
 ## Dashboard
