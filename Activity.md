@@ -2,6 +2,19 @@
 To effectively manage the project development, the team adopted a task separation approach. The tasks were divided into logical units, and team members were assigned specific responsibilities based on their expertise. This ensured a streamlined development process and allowed for efficient progress tracking.
 
 ## Login & Signup
+Let's take a closer look at the login interface of our library management system app, updated by me(E/19/413). This part focuses on enhancing user experience and ensuring seamless access.
+
+If you're a new user, simply click on the "Register" button to create your unique account. The registration process is quick and easy, guiding you through the necessary steps.
+
+During registration, we prioritize the security and accuracy of your information. We validate the email, mobile number, and password fields to ensure correctness.
+
+For the email address, we check its format to avoid errors or typos, ensuring you receive important notifications from the library.
+When providing your mobile number, we verify that it has exactly 10 digits. This step ensures accurate communication and notifications related to your library account. Setting your password requires a minimum of 8 characters. This strengthens the security of your account and protects your personal information. After successful registration, we send a confirmation email to activate your account. This step ensures the security of your account and prevents unauthorized access.
+
+To enhance convenience, we have included a "Remember me" checkbox. This feature saves your login credentials, saving you time when accessing the app frequently.
+
+In case you forget your password, we offer a "Forgot password" option. Clicking on the link provided will guide you through the password reset process, allowing smooth account access.
+
 
 ## Add Book | Books borrowed & returned update
 As a member of the library management system project team, I(E/19/137) played a key role in creating and managing the book database using Firebase. Additionally, I was responsible for implementing the book update and book return functionality. Here's a comprehensive overview of my contributions:
