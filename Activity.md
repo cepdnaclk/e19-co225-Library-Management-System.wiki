@@ -134,7 +134,7 @@ These functionalities enhance the administrative capabilities of our library dat
 ## Book List
 
 ## Dashboard
-n our library management system app, we have customized the dashboard to cater to the specific needs and roles of different user categories: administrators, staff members, and regular users. Let's explore how the dashboard adapts to provide a tailored experience for each user category.
+In our library management system app, we have customized the dashboard to cater to the specific needs and roles of different user categories: administrators, staff members, and regular users. Let's explore how the dashboard adapts to provide a tailored experience for each user category.
 
 Regular users, also known as library patrons, are presented with a user-friendly dashboard that is designed specifically to meet their needs. They can easily explore the book list and search for books. Upon selecting a book, they can view all the details associated with it.
 
