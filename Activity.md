@@ -47,3 +47,21 @@ My contributions encompassed creating and managing the book database, designing 
 ## Book List
 
 ## Dashboard
+n our library management system app, we have customized the dashboard to cater to the specific needs and roles of different user categories: administrators, staff members, and regular users. Let's explore how the dashboard adapts to provide a tailored experience for each user category.
+
+Regular users, also known as library patrons, are presented with a user-friendly dashboard that is designed specifically to meet their needs. They can easily explore the book list and search for books. Upon selecting a book, they can view all the details associated with it.
+
+Administrators, on the other hand, have access to a comprehensive set of tools and functionalities in their dashboard, enabling them to efficiently manage the library system. They can view user details, including individual user profiles with detailed descriptions. Administrators also have the ability to change a user's category to Staff or Admin and can even delete a user if necessary. Similar functions are available for managing staff details as well.
+
+Staff members, while not having access to staff details, can view user details in their dashboard. They also have the responsibility of handling book issuing and returns, making these functionalities readily available to them.
+
+By tailoring the dashboard based on user categories, our library management system app ensures that each group of users has access to the specific tools and functionalities relevant to their roles and requirements. This approach optimizes efficiency and usability, creating a personalized experience for all users.
+
+E/19/170 has implemented these customized dashboard functions to enhance the functionality and user experience of our library management system app and the dashboard interface has been expertly crafted by E/19/100 to cater to the specific needs and roles of different user categories: administrators, staff members, and regular users. 
+
+## User Profile Details
+ The "My Account" tab in our library management system app, skillfully developed by E/19/349, provides users with a comprehensive view of their personal details and offers easy management and updating capabilities.
+
+Within the user profile tab, users can access a complete set of details associated with their account. This includes their name, email address, mobile number, and any other relevant information provided during the registration process. The user profile serves as a centralized hub for users to review and access their personal information.
+
+As an additional feature, our app allows users to edit their user details. By simply clicking on the "Edit profile" button, users can easily make changes to their personal information whenever necessary. This ensures that their profile remains up to date, reflecting any modifications to their contact information or other relevant details.
