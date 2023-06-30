@@ -65,40 +65,71 @@ This enhancement significantly improves the user experience, making the book sea
 
 The book search functionality is implemented in the `BOOK_SEARCH` class, which extends the `AppCompatActivity` class.
 
-'''
-The staff search and member search functionalities in our library database management system mobile app allow staff members and administrators to search for staff and member details using their email IDs as unique identifiers. These features provide quick access to important information about staff and members for administrative purposes. Both functionalities are only available for staff and administrators.
+## Staff Search
 
-== Staff Search ==
+The staff search feature in our library database management system mobile app allows authorized staff members and administrators to retrieve detailed information about staff members by searching with their email IDs. This feature provides quick access to important staff information for administrative purposes. The staff search functionality is only available for staff and administrators.(This part was developed by E/19/133)
 
-The staff search feature enables authorized staff members and administrators to retrieve detailed information about staff members by searching with their email IDs.
+### Functionality
 
-=== Functionality ===
+- **User Input**: Staff members or administrators enter the email ID of the staff member they want to search for in the designated search bar.
+- **Data Retrieval**: The app compares the user's input with the email IDs stored in the backend database.
+  - If a match is found, the app retrieves the staff member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
+  - If no match is found, the app displays a "failed to read" message, indicating that the staff member was not found in the database.
+- **Success Message**: Upon successful retrieval of staff member information, the app displays a "successfully read" message, providing feedback to the user.
+- **Empty Search**: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
 
-- User Input: Staff members or administrators enter the email ID of the staff member they want to search for in the designated search bar.
-- Data Retrieval: The app compares the user's input with the email IDs stored in the backend database.
-- If a match is found, the app retrieves the staff member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
-- If no match is found, the app displays a "failed to read" message, indicating that the staff member was not found in the database.
-- Success Message: Upon successful retrieval of staff member information, the app displays a "successfully read" message, providing feedback to the user.
-- Empty Search: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
+#### Access Control
 
-== Member Search ==
+The staff search feature is restricted to authorized staff members and administrators to ensure the privacy and security of staff information.
 
-The member search feature allows authorized staff members and administrators to retrieve detailed information about library members using their email IDs.
+#### Efficient Management
 
-=== Functionality ===
+The staff search functionality enables efficient management of staff records by providing a convenient way to retrieve staff information based on their email IDs.
 
-- User Input: Staff members or administrators enter the email ID of the member they want to search for in the designated search bar.
-- Data Retrieval: The app compares the user's input with the email IDs stored in the backend database.
-- If a match is found, the app retrieves the member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
-- If no match is found, the app displays a "failed to read" message, indicating that the member was not found in the database.
-- Success Message: Upon successful retrieval of member information, the app displays a "successfully read" message, providing feedback to the user.
-- Empty Search: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
+#### Streamlined Workflow
 
-=== Note ===
+By quickly accessing staff details through the search feature, administrators can streamline various administrative tasks such as payroll management, performance evaluations, and communication.
+
+#### Data Accuracy
+
+The staff search functionality ensures accurate retrieval of staff information from the backend database, minimizing manual errors and ensuring up-to-date records.
+
+## Member Search
+
+The member search feature in our library database management system mobile app allows authorized staff members and administrators to retrieve detailed information about library members by searching with their email IDs. This feature provides quick access to member information for administrative purposes. The member search functionality is only available for staff and administrators.(This part was developed by E/19/133)
+
+### Functionality
+
+- **User Input**: Staff members or administrators enter the email ID of the member they want to search for in the designated search bar.
+- **Data Retrieval**: The app compares the user's input with the email IDs stored in the backend database.
+  - If a match is found, the app retrieves the member's details, including their name, NIC number, date of birth, address, gender, email, and mobile number.
+  - If no match is found, the app displays a "failed to read" message, indicating that the member was not found in the database.
+- **Success Message**: Upon successful retrieval of member information, the app displays a "successfully read" message, providing feedback to the user.
+- **Empty Search**: If the user leaves the search bar empty and tries to search, the app displays a "please enter email ID" message, prompting the user to provide a valid email ID.
+
+#### Access Control
+
+The member search feature is limited to authorized staff members and administrators, ensuring the confidentiality of member information.
+
+#### Effective Communication
+
+The member search functionality facilitates effective communication with library members by providing staff members with access to their contact details such as email and mobile number.
+
+#### Membership Management
+
+By retrieving member information through the search feature, staff members can efficiently manage membership-related tasks such as renewals, issuing library cards, and tracking borrowing history.
+
+#### Personalized Service
+
+With the member search functionality, staff members can provide personalized assistance to library members based on their specific needs and preferences.
+
+### Note
 
 The staff search and member search functionalities are designed specifically for staff members and administrators to access sensitive information. Regular users do not have access to these features.
 
 These functionalities enhance the administrative capabilities of our library database management system, providing quick and convenient access to staff and member details for authorized personnel.
+
+
 
 ## Book List
 
