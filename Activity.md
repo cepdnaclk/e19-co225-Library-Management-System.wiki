@@ -42,6 +42,17 @@ My contributions encompassed creating and managing the book database, designing 
 
 ## Reservation
 
+where users can reserve or request books through our app. When a user searches for a book and it is available (with more than one copy), a "Reserve Now" button will be displayed. Clicking on this button will take the user to the next page, where they can see a calendar model to choose a convenient reservation date.
+Until the user selects a date from the calendar, the "Proceed" button will not be clickable. Once the user chooses a date, the "Proceed" button will change its state to clickable. Clicking on the "Proceed" button will send the user ID, reservation date, book name, and book ID details to the Reservation table in the database. Simultaneously, the number of copies for that book in the Book table will be decreased by one. This ensures that only the available number of copies are reserved, and the availability is updated for other users.
+After the reservation is successfully completed, a message saying "Reservation is successful" will pop up, and the app will return to the book search page.
+
+## Requesting
+
+
+In the situation where a book is available in the library but there are currently no copies, a "Request Now" button will be displayed instead of the "Reserve Now" button. When the user clicks on the "Request Now" button, a message saying "Request successful" will pop up, and the book search screen will be displayed again. The book's name, book ID, and user ID will be sent to the Request table in the database.
+This way, users can reserve available books and request unavailable books, allowing them to know when a book will be returned to the library and giving them a chance to reserve it.
+
+
 ## Book Search
 
 The book search functionality in our library database management system mobile app allows users to search for books by their names and retrieve detailed information about them. This feature was implemented using Android Studio and Firebase as the backend database.(This part was developed by E/19/133)
